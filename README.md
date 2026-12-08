@@ -100,21 +100,33 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Charles Agentic Access](https://apis.io/agentic-access/charles/charles-agentic-access/)
+- [Charles University Agentic Access](https://apis.io/agentic-access/charles/charles-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
+- [CorrectResponse](https://apis.io/schemas/charles/charles-correct-response/)
 - [LanguageResource](https://apis.io/schemas/charles/charles-language/)
+- [LanguageResource](https://apis.io/schemas/charles/charles-language-resource/)
+- [LanguagesResource](https://apis.io/schemas/charles/charles-languages-resource/)
 - [ModelResource](https://apis.io/schemas/charles/charles-model/)
+- [ModelList](https://apis.io/schemas/charles/charles-model-list/)
+- [ModelResource](https://apis.io/schemas/charles/charles-model-resource/)
+- [ModelsResource](https://apis.io/schemas/charles/charles-models-resource/)
+- [ProcessRequest](https://apis.io/schemas/charles/charles-process-request/)
+- [RecognizeRequest](https://apis.io/schemas/charles/charles-recognize-request/)
+- [RootResource](https://apis.io/schemas/charles/charles-root-resource/)
+- [ServiceResponse](https://apis.io/schemas/charles/charles-service-response/)
+- [SuggestionsResponse](https://apis.io/schemas/charles/charles-suggestions-response/)
+- [TokenizeRequest](https://apis.io/schemas/charles/charles-tokenize-request/)
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Charles Language Structure](https://apis.io/json-structure/charles/charles-language-structure/)
-- [Charles Model Structure](https://apis.io/json-structure/charles/charles-model-structure/)
+- [Charles University Language Structure](https://apis.io/json-structure/charles/charles-language-structure/)
+- [Charles University Model Structure](https://apis.io/json-structure/charles/charles-model-structure/)
 
 #### JSON-LD (1)
 
@@ -132,14 +144,14 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Charles Get Language Collection Example](https://apis.io/examples/charles/charles-get-language-collection-example/)
-- [Charles Get Model Collection Example](https://apis.io/examples/charles/charles-get-model-collection-example/)
-- [Charles Korektor Suggestions Example](https://apis.io/examples/charles/charles-korektor-suggestions-example/)
-- [Charles Morphodita Tag Example](https://apis.io/examples/charles/charles-morphodita-tag-example/)
-- [Charles Nametag Models Example](https://apis.io/examples/charles/charles-nametag-models-example/)
-- [Charles Nametag Recognize Example](https://apis.io/examples/charles/charles-nametag-recognize-example/)
-- [Charles Post Model Item Example](https://apis.io/examples/charles/charles-post-model-item-example/)
-- [Charles Udpipe Process Example](https://apis.io/examples/charles/charles-udpipe-process-example/)
+- [Charles University Get Language Collection Example](https://apis.io/examples/charles/charles-get-language-collection-example/)
+- [Charles University Get Model Collection Example](https://apis.io/examples/charles/charles-get-model-collection-example/)
+- [Charles University Korektor Suggestions Example](https://apis.io/examples/charles/charles-korektor-suggestions-example/)
+- [Charles University Morphodita Tag Example](https://apis.io/examples/charles/charles-morphodita-tag-example/)
+- [Charles University Nametag Models Example](https://apis.io/examples/charles/charles-nametag-models-example/)
+- [Charles University Nametag Recognize Example](https://apis.io/examples/charles/charles-nametag-recognize-example/)
+- [Charles University Post Model Item Example](https://apis.io/examples/charles/charles-post-model-item-example/)
+- [Charles University Udpipe Process Example](https://apis.io/examples/charles/charles-udpipe-process-example/)
 
 #### Collections (3)
 
@@ -160,26 +172,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Charles Domain Security](https://apis.io/security/charles/charles-domain-security/)
-- [Charles Vulnerability Disclosure](https://apis.io/security/charles/charles-vulnerability-disclosure/)
+- [Charles University Domain Security](https://apis.io/security/charles/charles-domain-security/)
+- [Charles University Vulnerability Disclosure](https://apis.io/security/charles/charles-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Charles Plans Pricing](https://apis.io/plans/charles/charles-plans-pricing/)
+- [Charles University Plans Pricing](https://apis.io/plans/charles/charles-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Charles Rate Limits](https://apis.io/rate-limits/charles/charles-rate-limits/)
+- [Charles University Rate Limits](https://apis.io/rate-limits/charles/charles-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Charles Finops](https://apis.io/finops/charles/charles-finops/)
+- [Charles University Finops](https://apis.io/finops/charles/charles-finops/)
 
 ## Where to find this API
 
@@ -189,23 +201,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://lindat.mff.cuni.cz/en/services)
 - [API reference](https://lindat.mff.cuni.cz/services/udpipe/api-reference.php)
 - [Support](https://lindat.mff.cuni.cz/user_feedback)
+- [Security](https://csirt.cuni.cz/en/incident_reporting)
 - [Terms of service](https://lindat.mff.cuni.cz/en/terms-of-use)
 - [GitHub](https://github.com/UKUK-Repository-Dept)
 
 ## API Evangelist rating
 
-**Kin Score 32.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 82.1 |
-| Contract quality | 48.6 |
+| Contract quality | 55.0 |
 | Contract governance | 9.8 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 15.8 |
+| Access clarity | 21.3 |
 
-**Agent readiness 20.4** — agent-aware
+**Agent readiness 21.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -228,6 +241,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Education & Research
 
